@@ -1,0 +1,8 @@
+[component]
+name = "syncthing"
+version = "0.1.0"
+category = "networking"
+description = "SigmaOS continuous file synchronization"
+maintainer = "AaryanSinghChauhan09"
+license = "GPL-3.0-or-later"
+rolling = true
