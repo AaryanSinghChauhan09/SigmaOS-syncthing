@@ -1,6 +1,6 @@
 ---
 name: sigmaos-syncthing-maintenance
-description: Maintain SigmaOS-syncthing (system): SigmaOS continuous file synchronization
+description: "Maintain SigmaOS-syncthing (system): SigmaOS continuous file synchronization"
 ---
 
 # SigmaOS-syncthing Maintenance & Parity Skill
