@@ -5,8 +5,17 @@ Continuous peer-to-peer file synchronization for SigmaOS.
 Automated agents working on this component must:
 - Maintain `#![forbid(unsafe_code)]` where applicable (except low-level kernel/MM/driver modules).
 - Keep all code and documentation SigmaOS-native (no foreign distro references).
-- Run `cargo test --offline` (with `--lib` for `#![no_std]` kernel crates) before committing.
+- Docs/manifest-only component — no compile step; verify `bash -n tools-sigmaos.sh` and TOML validity before committing.
 - Keep `COMPONENT.toml`, `README.md` (`## See Also`), and `tools-sigmaos.sh` up to date.
+
+## Build & Test
+
+```sh
+bash -n tools-sigmaos.sh
+python3 -c "import tomllib; tomllib.load(open('COMPONENT.toml','rb'))"
+```
+
+Docs/manifest-only component — no compile step; CI validates manifests and shell syntax.
 
 ## Repository Skill
 
