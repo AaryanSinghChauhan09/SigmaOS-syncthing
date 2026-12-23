@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-syncthing"
 version = "0.1.0"
-category = "networking"
+category = "Applications"
 description = "SigmaOS continuous file synchronization"
 maintainer = "AaryanSinghChauhan09"
 language = "shell"
