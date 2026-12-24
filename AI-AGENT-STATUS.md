@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-syncthing
-- **Description:** SigmaOS continuous file synchronization
+- **Description:** Continuous file synchronization
 - **Implementation:** 1 shell script(s), ~79 LOC
 - **Language:** shell · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: expand stub docs/README.md with wiki pointer (2026-12-23)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** chore(manifest): align category field with registry taxonomy (2026-12-23)
+- **Working tree:** 5 uncommitted change(s)
 
 ## Connection status
 
